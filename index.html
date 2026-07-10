@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LifeRap — Pass Your Licensing Exam</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, sans-serif; background: #0b0c10; color: #e5e7eb; }
+    a { color: #7dd3fc; }
+    header { padding: 20px 24px; border-bottom: 1px solid #111827; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 24px; }
+    .grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    @media (min-width: 780px) { .grid { grid-template-columns: 1fr 1fr; } }
+    .card { border: 1px solid #111827; border-radius: 16px; padding: 20px; background: #0f1218; }
+    .btn { display: inline-flex; align-items: center; gap: 10px; padding: 12px 16px; border-radius: 12px; border: 1px solid #344155; background: #111827; color: #e5e7eb; cursor: pointer; }
+    .select { padding: 12px 14px; border-radius: 12px; border: 1px solid #344155; background: #0b0c10; color: #e5e7eb; min-width: 220px; }
+    .muted { color: #9ca3af; }
+    .section { margin-top: 24px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container" style="padding-top: 0; padding-bottom: 0;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+        <div>
+          <div style="font-weight:700;letter-spacing:0.3px;">LifeRap</div>
+          <div class="muted" style="font-size:13px;">50-state life insurance exam prep — tutor & rapper modes</div>
+        </div>
+        <nav style="display:flex;gap:16px;align-items:center;">
+          <a href="#tutor">Tutor</a>
+          <a href="#rapper">Rapper</a>
+          <button class="btn" onclick="window.location.hash='#start'">Start Studying</button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section style="padding: 32px 0;">
+      <h1 style="font-size: 40px; line-height: 1.1; margin: 0 0 12px;">Study smarter for your life insurance license</h1>
+      <p class="muted" style="font-size: 18px; max-width: 760px;">Choose your state, pick your license path, and switch between tutor mode and rapper mode. Built for people who want straight talk, not corporate prep fluff.</p>
+      <div class="section" id="start">
+        <div style="display:flex;flex-direction:column;gap:12px;max-width: 640px;">
+          <select id="state" class="select">
+            <option value="">Select your state</option>
+            <option>Alabama</option><option>Alaska</option><option>Arizona</option><option>Arkansas</option><option>California</option>
+            <option>Colorado</option><option>Connecticut</option><option>Delaware</option><option>District of Columbia</option><option>Florida</option>
+            <option>Georgia</option><option>Hawaii</option><option>Idaho</option><option>Illinois</option><option>Indiana</option>
+            <option>Iowa</option><option>Kansas</option><option>Kentucky</option><option>Louisiana</option><option>Maine</option>
+            <option>Maryland</option><option>Massachusetts</option><option>Michigan</option><option>Minnesota</option><option>Mississippi</option>
+            <option>Missouri</option><option>Montana</option><option>Nebraska</option><option>Nevada</option><option>New Hampshire</option>
+            <option>New Jersey</option><option>New Mexico</option><option>New York</option><option>North Carolina</option><option>North Dakota</option>
+            <option>Ohio</option><option>Oklahoma</option><option>Oregon</option><option>Pennsylvania</option><option>Rhode Island</option>
+            <option>South Carolina</option><option>South Dakota</option><option>Tennessee</option><option>Texas</option><option>Utah</option>
+            <option>Vermont</option><option>Virginia</option><option>Washington</option><option>West Virginia</option><option>Wisconsin</option>
+            <option>Wyoming</option>
+          </select>
+          <select id="license" class="select">
+            <option value="">Select license type</option>
+            <option>Life</option>
+            <option>Health</option>
+            <option>Life &amp; Health</option>
+          </select>
+          <button class="btn" id="enterBtn" style="justify-content:center;">Enter Prep</button>
+        </div>
+        <p class="muted" style="margin-top:10px;font-size:13px;">This is a UI shell MVP. Tutor mode and rapper mode flows are placeholders for the approved scope.</p>
+      </div>
+    </section>
+
+    <section id="tutor" class="section">
+      <div class="grid">
+        <div class="card">
+          <h3 style="margin: 0 0 8px;">Tutor Mode</h3>
+          <p class="muted" style="margin: 0;">Flashcards, weak-area targeting, and a mini mock exam flow. Coming next in the approved build.</p>
+        </div>
+        <div class="card">
+          <h3 style="margin: 0 0 8px;">Study Plan</h3>
+          <p class="muted" style="margin: 0;">Daily study generator based on your state exam outline. Placeholder for approved custom build.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="rapper" class="section">
+      <div class="grid">
+        <div class="card">
+          <h3 style="margin: 0 0 8px;">Rapper Mode</h3>
+          <p class="muted" style="margin: 0;">Concept-to-rhyme scaffold and beat-backed hooks. Placeholder for approved custom build.</p>
+        </div>
+        <div class="card">
+          <h3 style="margin: 0 0 8px;">Mastery Meter</h3>
+          <p class="muted" style="margin: 0;">Tracks concept mastery and suggests rapper or tutor review. Placeholder for approved custom build.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding: 28px 0;">
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+          <div>
+            <div style="font-weight:700;">Ready to build the real prep engine?</div>
+            <div class="muted" style="font-size:14px;">This MVP is the approved shell. Next is approved-scope build only.</div>
+          </div>
+          <button class="btn" id="notifyBtn">Notify me at launch</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer style="border-top:1px solid #111827;margin-top: 20px;">
+    <div class="container muted" style="font-size:13px;padding-top:18px;padding-bottom:18px;">
+      LifeRap MVP shell — built from approved merge proposal only.
+    </div>
+  </footer>
+
+  <script>
+    const state = document.getElementById('state');
+    const license = document.getElementById('license');
+    const enterBtn = document.getElementById('enterBtn');
+    const notifyBtn = document.getElementById('notifyBtn');
+    enterBtn.addEventListener('click', () => {
+      const s = state.value;
+      const l = license.value;
+      if (!s || !l) {
+        alert('Select a state and license type.');
+        return;
+      }
+      window.location.hash = '#tutor';
+      alert('Approved shell only. Tutor and Rapper modes are next.');
+    });
+    notifyBtn.addEventListener('click', () => {
+      const email = prompt('Enter your email for launch updates:');
+      if (email) alert('Saved locally in this shell only. No backend yet.');
+    });
+  </script>
+</body>
+</html>
